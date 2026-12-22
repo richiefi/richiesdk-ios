@@ -20,13 +20,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "RichieSDK",
-            url: "https://github.com/richiefi/richiesdk-ios/releases/download/202612.33.0/richiesdk-ios-202612.33.0.zip",
-            checksum: "cc2c1cea543b84e766880be12e1f05868f367faafdca762028a0ac88801b5058"
+            url: "https://github.com/richiefi/richiesdk-ios/releases/download/202612.59.0/richiesdk-ios-202612.59.0.zip",
+            checksum: "2b0df6520ce991851fc58cfa1be25e13a45081f035dd6a5ef6e0c31eb026213d"
         ),
         .binaryTarget(
             name: "RichieEditionsSDK",
-            url: "https://github.com/richiefi/richiesdk-ios/releases/download/202612.33.0/richieeditionssdk-ios-202612.33.0.zip",
-            checksum: "43745a6555fc115f39f8790a42b6f64d7163ccf04a42e403f55c486ea3d0f21f"
+            url: "https://github.com/richiefi/richiesdk-ios/releases/download/202612.59.0/richieeditionssdk-ios-202612.59.0.zip",
+            checksum: "562c205d2e4ed6250f45e7c731e904b5e0d3ec44b18751c10a43e144ef476809"
         ),
     ]
 )
